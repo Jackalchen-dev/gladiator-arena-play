@@ -118,19 +118,43 @@
           display: block;
         }
       }
-      #save-code-overlay {
+      #save-code-overlay,
+      #rename-overlay,
+      #debt-overlay {
         position: fixed;
         inset: 0;
         z-index: 60;
         display: none;
         align-items: center;
         justify-content: center;
-        background: rgba(8, 5, 3, 0.76);
+        background: rgba(8, 5, 3, 0.78);
         padding: 16px;
         box-sizing: border-box;
       }
-      #save-code-overlay.open {
+      #save-code-overlay.open,
+      #rename-overlay.open,
+      #debt-overlay.open {
         display: flex;
+      }
+      .save-modal-textinput {
+        width: 100%;
+        box-sizing: border-box;
+        border-radius: 6px;
+        border: 1.5px solid #8a6430;
+        background: #f3e4c4;
+        color: #2c1a0e;
+        padding: 10px 12px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .save-btn.danger {
+        border-color: #d96b5c;
+        color: #ffe8e4;
+        background: linear-gradient(180deg, #8e2a1f 0%, #5e1810 100%);
+      }
+      .save-btn:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
       }
       .save-modal-card {
         width: min(560px, 94vw);
@@ -209,7 +233,7 @@
         transform: translateY(1px);
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-B5xd1_YW.js"></script>
+    <script type="module" crossorigin src="./assets/index-C9I6VDKx.js"></script>
   </head>
   <body>
     <div id="boot-splash" aria-live="polite">
@@ -232,6 +256,34 @@
           <input id="save-code-file" type="file" accept=".json,.txt" style="display: none" />
           <button id="save-code-secondary" class="save-btn" type="button"></button>
           <button id="save-code-primary" class="save-btn primary" type="button"></button>
+        </div>
+      </div>
+    </div>
+    <div id="rename-overlay" role="dialog" aria-modal="true" aria-labelledby="rename-title">
+      <div class="save-modal-card">
+        <div class="save-modal-head">
+          <h2 id="rename-title" class="save-modal-title">修改角斗士名称</h2>
+          <button id="rename-close" class="save-btn" type="button">关闭</button>
+        </div>
+        <p id="rename-desc" class="save-modal-desc">输入新的角斗士名称（最多 12 字，留空则恢复默认名）：</p>
+        <input id="rename-input" class="save-modal-textinput" type="text" maxlength="12" autocomplete="off" />
+        <div id="rename-status" class="save-modal-status"></div>
+        <div class="save-modal-actions">
+          <button id="rename-reset" class="save-btn" type="button">恢复默认名</button>
+          <button id="rename-confirm" class="save-btn primary" type="button">确认改名</button>
+        </div>
+      </div>
+    </div>
+    <div id="debt-overlay" role="dialog" aria-modal="true" aria-labelledby="debt-title">
+      <div class="save-modal-card">
+        <div class="save-modal-head">
+          <h2 id="debt-title" class="save-modal-title">庄园账房 · 本期还款</h2>
+        </div>
+        <p id="debt-desc" class="save-modal-desc"></p>
+        <div id="debt-status" class="save-modal-status"></div>
+        <div class="save-modal-actions">
+          <button id="debt-secondary" class="save-btn danger" type="button"></button>
+          <button id="debt-primary" class="save-btn primary" type="button"></button>
         </div>
       </div>
     </div>
