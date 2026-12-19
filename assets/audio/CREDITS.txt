@@ -1,0 +1,12 @@
+Audio Credits & Licenses (004-gladiator-arena)
+==============================================
+BGM & Stingers:
+- "Virtutes Instrumenti", "Clash Defiant", "Heroic Age" by Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0 License (CC BY 4.0)
+  http://creativecommons.org/licenses/by/4.0/
+- "Battle Theme A" by cynicmusic (OpenGameArt.org) — CC0 Public Domain
+
+Combat & UI SFX (CC0 Public Domain, OpenGameArt.org):
+- "RPG Sound Pack" by artisticdude (CC0)
+- "20 Sword Sound Effects (Attacks and Clashes)" by StarNinjas (CC0)
+- "100 CC0 SFX #2" by rubberduck (CC0)

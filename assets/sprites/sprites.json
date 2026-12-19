@@ -1,0 +1,1589 @@
+{
+  "schemaVersion": "1.0.0",
+  "sprites": {
+    "legion": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "legion-idle-00.png",
+            "legion-idle-01.png",
+            "legion-idle-02.png",
+            "legion-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "legion-attack-00.png",
+            "legion-attack-01.png",
+            "legion-attack-02.png",
+            "legion-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "legion-hit-00.png",
+            "legion-hit-01.png",
+            "legion-hit-02.png",
+            "legion-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "legion-die-00.png",
+            "legion-die-01.png",
+            "legion-die-02.png",
+            "legion-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "legion-victory-00.png",
+            "legion-victory-01.png",
+            "legion-victory-02.png",
+            "legion-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.03
+        }
+      }
+    },
+    "thraex": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "thraex-idle-00.png",
+            "thraex-idle-01.png",
+            "thraex-idle-02.png",
+            "thraex-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "thraex-attack-00.png",
+            "thraex-attack-01.png",
+            "thraex-attack-02.png",
+            "thraex-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.06
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "thraex-hit-00.png",
+            "thraex-hit-01.png",
+            "thraex-hit-02.png",
+            "thraex-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.04
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "thraex-die-00.png",
+            "thraex-die-01.png",
+            "thraex-die-02.png",
+            "thraex-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "thraex-victory-00.png",
+            "thraex-victory-01.png",
+            "thraex-victory-02.png",
+            "thraex-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.07
+        }
+      }
+    },
+    "murmillo": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "murmillo-idle-00.png",
+            "murmillo-idle-01.png",
+            "murmillo-idle-02.png",
+            "murmillo-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "murmillo-attack-00.png",
+            "murmillo-attack-01.png",
+            "murmillo-attack-02.png",
+            "murmillo-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "murmillo-hit-00.png",
+            "murmillo-hit-01.png",
+            "murmillo-hit-02.png",
+            "murmillo-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.08
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "murmillo-die-00.png",
+            "murmillo-die-01.png",
+            "murmillo-die-02.png",
+            "murmillo-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "murmillo-victory-00.png",
+            "murmillo-victory-01.png",
+            "murmillo-victory-02.png",
+            "murmillo-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "retiarius": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "retiarius-idle-00.png",
+            "retiarius-idle-01.png",
+            "retiarius-idle-02.png",
+            "retiarius-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "retiarius-attack-00.png",
+            "retiarius-attack-01.png",
+            "retiarius-attack-02.png",
+            "retiarius-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "retiarius-hit-00.png",
+            "retiarius-hit-01.png",
+            "retiarius-hit-02.png",
+            "retiarius-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "retiarius-die-00.png",
+            "retiarius-die-01.png",
+            "retiarius-die-02.png",
+            "retiarius-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "retiarius-victory-00.png",
+            "retiarius-victory-01.png",
+            "retiarius-victory-02.png",
+            "retiarius-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.02
+        }
+      }
+    },
+    "dimachaerus": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-idle-00.png",
+            "dimachaerus-idle-01.png",
+            "dimachaerus-idle-02.png",
+            "dimachaerus-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-attack-00.png",
+            "dimachaerus-attack-01.png",
+            "dimachaerus-attack-02.png",
+            "dimachaerus-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.05
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-hit-00.png",
+            "dimachaerus-hit-01.png",
+            "dimachaerus-hit-02.png",
+            "dimachaerus-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.04
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-die-00.png",
+            "dimachaerus-die-01.png",
+            "dimachaerus-die-02.png",
+            "dimachaerus-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-victory-00.png",
+            "dimachaerus-victory-01.png",
+            "dimachaerus-victory-02.png",
+            "dimachaerus-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.1
+        }
+      }
+    },
+    "beast": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "beast-idle-00.png",
+            "beast-idle-01.png",
+            "beast-idle-02.png",
+            "beast-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "beast-attack-00.png",
+            "beast-attack-01.png",
+            "beast-attack-02.png",
+            "beast-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.1
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "beast-hit-00.png",
+            "beast-hit-01.png",
+            "beast-hit-02.png",
+            "beast-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "beast-die-00.png",
+            "beast-die-01.png",
+            "beast-die-02.png",
+            "beast-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "beast-victory-00.png",
+            "beast-victory-01.png",
+            "beast-victory-02.png",
+            "beast-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 0.99
+        }
+      }
+    },
+    "archer": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "archer-idle-00.png",
+            "archer-idle-01.png",
+            "archer-idle-02.png",
+            "archer-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "archer-attack-00.png",
+            "archer-attack-01.png",
+            "archer-attack-02.png",
+            "archer-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "archer-hit-00.png",
+            "archer-hit-01.png",
+            "archer-hit-02.png",
+            "archer-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "archer-die-00.png",
+            "archer-die-01.png",
+            "archer-die-02.png",
+            "archer-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "archer-victory-00.png",
+            "archer-victory-01.png",
+            "archer-victory-02.png",
+            "archer-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.02
+        }
+      }
+    },
+    "archer-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "archer-elite-idle-00.png",
+            "archer-elite-idle-01.png",
+            "archer-elite-idle-02.png",
+            "archer-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "archer-elite-attack-00.png",
+            "archer-elite-attack-01.png",
+            "archer-elite-attack-02.png",
+            "archer-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 0.99
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "archer-elite-hit-00.png",
+            "archer-elite-hit-01.png",
+            "archer-elite-hit-02.png",
+            "archer-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.05
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "archer-elite-die-00.png",
+            "archer-elite-die-01.png",
+            "archer-elite-die-02.png",
+            "archer-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "archer-elite-victory-00.png",
+            "archer-elite-victory-01.png",
+            "archer-elite-victory-02.png",
+            "archer-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "legion-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "legion-elite-idle-00.png",
+            "legion-elite-idle-01.png",
+            "legion-elite-idle-02.png",
+            "legion-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "legion-elite-attack-00.png",
+            "legion-elite-attack-01.png",
+            "legion-elite-attack-02.png",
+            "legion-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "legion-elite-hit-00.png",
+            "legion-elite-hit-01.png",
+            "legion-elite-hit-02.png",
+            "legion-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "legion-elite-die-00.png",
+            "legion-elite-die-01.png",
+            "legion-elite-die-02.png",
+            "legion-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "legion-elite-victory-00.png",
+            "legion-elite-victory-01.png",
+            "legion-elite-victory-02.png",
+            "legion-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 0.99
+        }
+      }
+    },
+    "thraex-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "thraex-elite-idle-00.png",
+            "thraex-elite-idle-01.png",
+            "thraex-elite-idle-02.png",
+            "thraex-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "thraex-elite-attack-00.png",
+            "thraex-elite-attack-01.png",
+            "thraex-elite-attack-02.png",
+            "thraex-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.05
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "thraex-elite-hit-00.png",
+            "thraex-elite-hit-01.png",
+            "thraex-elite-hit-02.png",
+            "thraex-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.04
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "thraex-elite-die-00.png",
+            "thraex-elite-die-01.png",
+            "thraex-elite-die-02.png",
+            "thraex-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "thraex-elite-victory-00.png",
+            "thraex-elite-victory-01.png",
+            "thraex-elite-victory-02.png",
+            "thraex-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "murmillo-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "murmillo-elite-idle-00.png",
+            "murmillo-elite-idle-01.png",
+            "murmillo-elite-idle-02.png",
+            "murmillo-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "murmillo-elite-attack-00.png",
+            "murmillo-elite-attack-01.png",
+            "murmillo-elite-attack-02.png",
+            "murmillo-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.05
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "murmillo-elite-hit-00.png",
+            "murmillo-elite-hit-01.png",
+            "murmillo-elite-hit-02.png",
+            "murmillo-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.04
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "murmillo-elite-die-00.png",
+            "murmillo-elite-die-01.png",
+            "murmillo-elite-die-02.png",
+            "murmillo-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "murmillo-elite-victory-00.png",
+            "murmillo-elite-victory-01.png",
+            "murmillo-elite-victory-02.png",
+            "murmillo-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 0.99
+        }
+      }
+    },
+    "retiarius-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "retiarius-elite-idle-00.png",
+            "retiarius-elite-idle-01.png",
+            "retiarius-elite-idle-02.png",
+            "retiarius-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "retiarius-elite-attack-00.png",
+            "retiarius-elite-attack-01.png",
+            "retiarius-elite-attack-02.png",
+            "retiarius-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.07
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "retiarius-elite-hit-00.png",
+            "retiarius-elite-hit-01.png",
+            "retiarius-elite-hit-02.png",
+            "retiarius-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.01
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "retiarius-elite-die-00.png",
+            "retiarius-elite-die-01.png",
+            "retiarius-elite-die-02.png",
+            "retiarius-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "retiarius-elite-victory-00.png",
+            "retiarius-elite-victory-01.png",
+            "retiarius-elite-victory-02.png",
+            "retiarius-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 0.95
+        }
+      }
+    },
+    "dimachaerus-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-elite-idle-00.png",
+            "dimachaerus-elite-idle-01.png",
+            "dimachaerus-elite-idle-02.png",
+            "dimachaerus-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-elite-attack-00.png",
+            "dimachaerus-elite-attack-01.png",
+            "dimachaerus-elite-attack-02.png",
+            "dimachaerus-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.12
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-elite-hit-00.png",
+            "dimachaerus-elite-hit-01.png",
+            "dimachaerus-elite-hit-02.png",
+            "dimachaerus-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.06
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-elite-die-00.png",
+            "dimachaerus-elite-die-01.png",
+            "dimachaerus-elite-die-02.png",
+            "dimachaerus-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "dimachaerus-elite-victory-00.png",
+            "dimachaerus-elite-victory-01.png",
+            "dimachaerus-elite-victory-02.png",
+            "dimachaerus-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "beast-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "beast-elite-idle-00.png",
+            "beast-elite-idle-01.png",
+            "beast-elite-idle-02.png",
+            "beast-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "beast-elite-attack-00.png",
+            "beast-elite-attack-01.png",
+            "beast-elite-attack-02.png",
+            "beast-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.03
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "beast-elite-hit-00.png",
+            "beast-elite-hit-01.png",
+            "beast-elite-hit-02.png",
+            "beast-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "beast-elite-die-00.png",
+            "beast-elite-die-01.png",
+            "beast-elite-die-02.png",
+            "beast-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "beast-elite-victory-00.png",
+            "beast-elite-victory-01.png",
+            "beast-elite-victory-02.png",
+            "beast-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 0.98
+        }
+      }
+    },
+    "parthian": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "parthian-idle-00.png",
+            "parthian-idle-01.png",
+            "parthian-idle-02.png",
+            "parthian-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "parthian-attack-00.png",
+            "parthian-attack-01.png",
+            "parthian-attack-02.png",
+            "parthian-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "parthian-hit-00.png",
+            "parthian-hit-01.png",
+            "parthian-hit-02.png",
+            "parthian-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "parthian-die-00.png",
+            "parthian-die-01.png",
+            "parthian-die-02.png",
+            "parthian-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "parthian-victory-00.png",
+            "parthian-victory-01.png",
+            "parthian-victory-02.png",
+            "parthian-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "parthian-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "parthian-elite-idle-00.png",
+            "parthian-elite-idle-01.png",
+            "parthian-elite-idle-02.png",
+            "parthian-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "parthian-elite-attack-00.png",
+            "parthian-elite-attack-01.png",
+            "parthian-elite-attack-02.png",
+            "parthian-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "parthian-elite-hit-00.png",
+            "parthian-elite-hit-01.png",
+            "parthian-elite-hit-02.png",
+            "parthian-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "parthian-elite-die-00.png",
+            "parthian-elite-die-01.png",
+            "parthian-elite-die-02.png",
+            "parthian-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "parthian-elite-victory-00.png",
+            "parthian-elite-victory-01.png",
+            "parthian-elite-victory-02.png",
+            "parthian-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "spartan": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "spartan-idle-00.png",
+            "spartan-idle-01.png",
+            "spartan-idle-02.png",
+            "spartan-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "spartan-attack-00.png",
+            "spartan-attack-01.png",
+            "spartan-attack-02.png",
+            "spartan-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "spartan-hit-00.png",
+            "spartan-hit-01.png",
+            "spartan-hit-02.png",
+            "spartan-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "spartan-die-00.png",
+            "spartan-die-01.png",
+            "spartan-die-02.png",
+            "spartan-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "spartan-victory-00.png",
+            "spartan-victory-01.png",
+            "spartan-victory-02.png",
+            "spartan-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "spartan-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "spartan-elite-idle-00.png",
+            "spartan-elite-idle-01.png",
+            "spartan-elite-idle-02.png",
+            "spartan-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "spartan-elite-attack-00.png",
+            "spartan-elite-attack-01.png",
+            "spartan-elite-attack-02.png",
+            "spartan-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "spartan-elite-hit-00.png",
+            "spartan-elite-hit-01.png",
+            "spartan-elite-hit-02.png",
+            "spartan-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "spartan-elite-die-00.png",
+            "spartan-elite-die-01.png",
+            "spartan-elite-die-02.png",
+            "spartan-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "spartan-elite-victory-00.png",
+            "spartan-elite-victory-01.png",
+            "spartan-elite-victory-02.png",
+            "spartan-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "nubian": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "nubian-idle-00.png",
+            "nubian-idle-01.png",
+            "nubian-idle-02.png",
+            "nubian-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "nubian-attack-00.png",
+            "nubian-attack-01.png",
+            "nubian-attack-02.png",
+            "nubian-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "nubian-hit-00.png",
+            "nubian-hit-01.png",
+            "nubian-hit-02.png",
+            "nubian-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "nubian-die-00.png",
+            "nubian-die-01.png",
+            "nubian-die-02.png",
+            "nubian-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "nubian-victory-00.png",
+            "nubian-victory-01.png",
+            "nubian-victory-02.png",
+            "nubian-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "nubian-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "nubian-elite-idle-00.png",
+            "nubian-elite-idle-01.png",
+            "nubian-elite-idle-02.png",
+            "nubian-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "nubian-elite-attack-00.png",
+            "nubian-elite-attack-01.png",
+            "nubian-elite-attack-02.png",
+            "nubian-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "nubian-elite-hit-00.png",
+            "nubian-elite-hit-01.png",
+            "nubian-elite-hit-02.png",
+            "nubian-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "nubian-elite-die-00.png",
+            "nubian-elite-die-01.png",
+            "nubian-elite-die-02.png",
+            "nubian-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "nubian-elite-victory-00.png",
+            "nubian-elite-victory-01.png",
+            "nubian-elite-victory-02.png",
+            "nubian-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "celtic": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "celtic-idle-00.png",
+            "celtic-idle-01.png",
+            "celtic-idle-02.png",
+            "celtic-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "celtic-attack-00.png",
+            "celtic-attack-01.png",
+            "celtic-attack-02.png",
+            "celtic-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "celtic-hit-00.png",
+            "celtic-hit-01.png",
+            "celtic-hit-02.png",
+            "celtic-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "celtic-die-00.png",
+            "celtic-die-01.png",
+            "celtic-die-02.png",
+            "celtic-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "celtic-victory-00.png",
+            "celtic-victory-01.png",
+            "celtic-victory-02.png",
+            "celtic-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "celtic-elite": {
+      "frame": [
+        256,
+        256
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "files": [
+            "celtic-elite-idle-00.png",
+            "celtic-elite-idle-01.png",
+            "celtic-elite-idle-02.png",
+            "celtic-elite-idle-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        },
+        "attack": {
+          "frames": 4,
+          "files": [
+            "celtic-elite-attack-00.png",
+            "celtic-elite-attack-01.png",
+            "celtic-elite-attack-02.png",
+            "celtic-elite-attack-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "hit": {
+          "frames": 4,
+          "files": [
+            "celtic-elite-hit-00.png",
+            "celtic-elite-hit-01.png",
+            "celtic-elite-hit-02.png",
+            "celtic-elite-hit-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "die": {
+          "frames": 4,
+          "files": [
+            "celtic-elite-die-00.png",
+            "celtic-elite-die-01.png",
+            "celtic-elite-die-02.png",
+            "celtic-elite-die-03.png"
+          ],
+          "fps": 8,
+          "loop": false,
+          "scale": 1.0
+        },
+        "victory": {
+          "frames": 4,
+          "files": [
+            "celtic-elite-victory-00.png",
+            "celtic-elite-victory-01.png",
+            "celtic-elite-victory-02.png",
+            "celtic-elite-victory-03.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "scale": 1.0
+        }
+      }
+    }
+  }
+}
