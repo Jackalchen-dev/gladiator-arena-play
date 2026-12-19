@@ -120,7 +120,9 @@
       }
       #save-code-overlay,
       #rename-overlay,
-      #debt-overlay {
+      #debt-overlay,
+      #rival-overlay,
+      #share-overlay {
         position: fixed;
         inset: 0;
         z-index: 60;
@@ -133,8 +135,36 @@
       }
       #save-code-overlay.open,
       #rename-overlay.open,
-      #debt-overlay.open {
+      #debt-overlay.open,
+      #rival-overlay.open,
+      #share-overlay.open {
         display: flex;
+      }
+      .rival-roster-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin: 10px 0 14px;
+        max-height: 260px;
+        overflow-y: auto;
+      }
+      .rival-fighter-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid #8a6430;
+        background: #f3e4c4;
+        color: #2c1a0e;
+        font-size: 14px;
+        font-weight: 800;
+      }
+      .rival-fighter-meta {
+        font-size: 12px;
+        font-weight: 700;
+        color: #6b4218;
       }
       .save-modal-textinput {
         width: 100%;
@@ -233,7 +263,7 @@
         transform: translateY(1px);
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-C9I6VDKx.js"></script>
+    <script type="module" crossorigin src="./assets/index-B_6TUNYn.js"></script>
   </head>
   <body>
     <div id="boot-splash" aria-live="polite">
@@ -284,6 +314,33 @@
         <div class="save-modal-actions">
           <button id="debt-secondary" class="save-btn danger" type="button"></button>
           <button id="debt-primary" class="save-btn primary" type="button"></button>
+        </div>
+      </div>
+    </div>
+    <div id="rival-overlay" role="dialog" aria-modal="true" aria-labelledby="rival-title">
+      <div class="save-modal-card">
+        <div class="save-modal-head">
+          <h2 id="rival-title" class="save-modal-title">对手情报</h2>
+          <button id="rival-close" class="save-btn" type="button">关闭</button>
+        </div>
+        <p id="rival-desc" class="save-modal-desc"></p>
+        <div id="rival-roster" class="rival-roster-list"></div>
+        <div class="save-modal-actions">
+          <button id="rival-ok" class="save-btn primary" type="button">知道了</button>
+        </div>
+      </div>
+    </div>
+    <div id="share-overlay" role="dialog" aria-modal="true" aria-labelledby="share-title">
+      <div class="save-modal-card">
+        <div class="save-modal-head">
+          <h2 id="share-title" class="save-modal-title">终局战报分享</h2>
+          <button id="share-close" class="save-btn" type="button">关闭</button>
+        </div>
+        <p class="save-modal-desc">包含名次、总积分、耗时天数与主力角斗士详情，可直接复制分享：</p>
+        <textarea id="share-text" class="save-modal-textarea" style="height: 210px;" readonly spellcheck="false"></textarea>
+        <div id="share-status" class="save-modal-status"></div>
+        <div class="save-modal-actions">
+          <button id="share-copy" class="save-btn primary" type="button">一键复制战报</button>
         </div>
       </div>
     </div>
